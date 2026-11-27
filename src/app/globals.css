@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 @theme {
-  /* Right Way brand, taken from the client's logo: pine green + burnished gold */
+  /* X Property palette: pine green + burnished gold (change here to re-theme for a client) */
   --color-pine-950: #08190e;
   --color-pine-900: #0f2b15;
   --color-pine-800: #153c1d;

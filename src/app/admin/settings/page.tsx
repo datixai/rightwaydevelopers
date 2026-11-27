@@ -10,7 +10,7 @@ import type { SiteSettings } from '@/types';
 
 const fields: { name: keyof SiteSettings; label: string; optional?: boolean; multiline?: boolean }[] = [
   { name: 'phoneDisplay', label: 'Phone (as shown on the site)' },
-  { name: 'whatsapp', label: 'WhatsApp number (digits only, e.g. 923106488886)' },
+  { name: 'whatsapp', label: 'WhatsApp number (digits only, e.g. 923001234567)' },
   { name: 'email', label: 'Email' },
   { name: 'address', label: 'Office address' },
   { name: 'hours', label: 'Office hours (one line each)', multiline: true },

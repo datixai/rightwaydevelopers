@@ -1,21 +1,25 @@
+/**
+ * X Property: demo template for real estate and construction agencies.
+ * To personalise for a client, change the values here (and the logo in public/brand),
+ * or connect Firebase and edit them in the admin panel (Settings).
+ */
 export const site = {
-  name: 'Right Way Developers and Real Estate',
-  short: 'Right Way',
+  name: 'X Property',
+  short: 'X Property',
   tagline: 'Build. Buy. Sell. Rent.',
-  description:
-    'Construction, property sales, brokerage and rentals under one team in Gulberg Greens, Islamabad.',
-  location: 'Gulberg Greens, Islamabad',
-  // Defaults until changed in admin Settings (taken from the current website)
-  phoneDisplay: '0310 6488886',
-  whatsapp: '923106488886',
-  email: 'info@rightwaydevelopersandrealestate.com',
-  url: 'https://rightwaydevelopersandrealestate.com',
-  address: 'Office No 01, Plaza# 11, GLC-RBS Gulberg Greens, Islamabad, Pakistan',
+  description: 'Construction, property sales, brokerage and rentals under one team.',
+  city: 'Islamabad',
+  // Placeholder contact details: replace for each client
+  phoneDisplay: '0300 0000000',
+  whatsapp: '',
+  email: '',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://xproperty.vercel.app',
+  address: 'Office address, Your City',
   hours: 'Monday - Friday: 9:00 AM - 6:00 PM\nSaturday: By Appointment',
-  mapUrl: 'https://www.google.com/maps/search/?api=1&query=Gulberg%20Greens%2C%20Islamabad%2C%20Pakistan',
+  mapUrl: '',
   social: {
-    facebook: 'https://www.facebook.com/share/1BtQFxTEsQ/',
-    instagram: 'https://www.instagram.com/rightwaydevelopers/',
+    facebook: '',
+    instagram: '',
   },
   nav: [
     { href: '/', label: 'Home' },

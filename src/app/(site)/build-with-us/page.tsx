@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 };
 
 const steps = [
-  { title: 'Consultation & Vision', text: 'We begin by understanding your unique requirements, lifestyle, and aesthetic preferences. Our experts work with you to conceptualize the initial framework of your bespoke property.', image: '/images/site/consultation.webp', Icon: MessagesSquare },
-  { title: 'Detailed Planning', text: 'Our architects and engineers develop comprehensive blueprints, ensuring structural integrity and optimizing space. We secure all necessary approvals to guarantee a seamless build.', image: '/images/site/planning-screens.webp', Icon: ClipboardList },
+  { title: 'Consultation & Vision', text: 'We begin by understanding your unique requirements, lifestyle, and aesthetic preferences. Our experts work with you to conceptualize the initial framework of your bespoke property.', image: '/images/site/villa-trees.webp', Icon: MessagesSquare },
+  { title: 'Detailed Planning', text: 'Our architects and engineers develop comprehensive blueprints, ensuring structural integrity and optimizing space. We secure all necessary approvals to guarantee a seamless build.', image: '/images/site/documents-stamp.webp', Icon: ClipboardList },
   { title: 'Master Construction', text: 'Our verified contractors bring the blueprints to life using premium materials. A dedicated project manager oversees every detail, ensuring the build adheres to our strict quality standards.', image: '/images/site/construction-towers.webp', Icon: HardHat },
   { title: 'Final Handover', text: 'After a rigorous final inspection, we present you with the keys to your new property. We ensure every finish is flawless, providing a truly turnkey, premium experience.', image: '/images/site/modern-house.webp', Icon: KeyRound },
 ];
@@ -35,7 +35,7 @@ export default async function BuildWithUs() {
         eyebrow="Build with us"
         title={'From Blueprint\nto _Handover_'}
         text="Elevate your vision with our premium construction services. We specialize in bespoke residential villas and high-end commercial spaces, ensuring meticulous attention to detail at every phase of the build."
-        image="/images/site/sketch-plans.webp"
+        image="/images/site/construction-towers.webp"
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Build With Us' }]}
       >
         <a href="#quote" className="btn-gold animate-fade-up mt-9" style={{ animationDelay: '650ms' }}>Start Your Project</a>
@@ -68,7 +68,7 @@ export default async function BuildWithUs() {
       <section id="quote" className="blueprint relative scroll-mt-24 bg-pine-900 py-24 text-white sm:py-32">
         <div className="mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-[1fr_1.15fr]">
           <div>
-            <Heading dark eyebrow="Ready to build?" title={'Request a\n_Quote_'} text="Partner with Right Way Developers and Real Estate for a construction experience defined by transparency, quality, and dedication." />
+            <Heading dark eyebrow="Ready to build?" title={'Request a\n_Quote_'} text="Partner with us for a construction experience defined by transparency, quality, and dedication." />
             <ul data-stagger className="mt-10 space-y-4">
               {perks.map(({ title, text, Icon }) => (
                 <li key={title} className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-5">

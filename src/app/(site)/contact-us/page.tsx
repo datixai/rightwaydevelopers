@@ -11,7 +11,7 @@ export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Contact Right Way Developers and Real Estate in Gulberg Greens, Islamabad, to build, buy, sell or rent property. Call or WhatsApp 0310 6488886.',
+  description: 'Contact X Property to build, buy, sell or rent property. Call, WhatsApp or send an enquiry.',
   alternates: { canonical: '/contact-us' },
 };
 
@@ -24,7 +24,7 @@ export default async function ContactUs({ searchParams }: { searchParams: Promis
   const cards = [
     { label: 'Location', value: settings.address, href: safeUrl(settings.mapUrl), Icon: MapPin, external: true },
     { label: 'Direct line', value: settings.phoneDisplay, href: `tel:${tel}`, Icon: Phone },
-    { label: 'WhatsApp', value: settings.phoneDisplay, href: wa ? `https://wa.me/${wa}` : '', Icon: WhatsAppIcon, external: true },
+    { label: 'WhatsApp', value: wa ? settings.phoneDisplay : '', href: `https://wa.me/${wa}`, Icon: WhatsAppIcon, external: true },
     { label: 'Email inquiry', value: email, href: email ? `mailto:${email}` : '', Icon: Mail },
   ].filter((c) => c.value);
 
@@ -35,7 +35,7 @@ export default async function ContactUs({ searchParams }: { searchParams: Promis
         eyebrow="Contact us"
         title={'Start Your\n_Journey._'}
         text="Whether you are looking to build a masterpiece, invest in premium land, or find your next luxury home in Islamabad, our team is ready to assist."
-        image="/images/site/gulberg-greens-aerial.webp"
+        image="/images/site/modern-facade.webp"
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Contact Us' }]}
       />
 

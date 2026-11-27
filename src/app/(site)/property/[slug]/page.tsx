@@ -39,7 +39,7 @@ export default async function PropertyPage({ params }: { params: Promise<{ slug:
   const rent = isRent(p);
   const wa = digits(settings.whatsapp);
   const tel = settings.phoneDisplay.replace(/[^\d+]/g, '');
-  const waLink = `https://wa.me/${wa}?text=${encodeURIComponent(`Hello Right Way, I'm interested in "${p.title}".`)}`;
+  const waLink = `https://wa.me/${wa}?text=${encodeURIComponent(`Hello, I'm interested in "${p.title}".`)}`;
   const similar = all.filter((x) => x.id !== p.id).sort((a, b) => Number(b.type === p.type) - Number(a.type === p.type) || Number(b.purpose === p.purpose) - Number(a.purpose === p.purpose)).slice(0, 3);
 
   const facts = [

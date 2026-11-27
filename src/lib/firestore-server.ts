@@ -62,7 +62,7 @@ async function withFallback<T>(load: () => Promise<T | null>, fallback: T, isEmp
     const value = await load();
     return value && !isEmpty(value) ? value : fallback;
   } catch (err) {
-    console.error('[Right Way] Firestore read failed, using defaults:', err);
+    console.error('[X Property] Firestore read failed, using defaults:', err);
     return fallback;
   }
 }

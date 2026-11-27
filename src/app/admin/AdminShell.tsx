@@ -8,7 +8,7 @@ import { useAuth, useRequireAuth } from '@/hooks/useAuth';
 import { seedDefaultContentOnce } from '@/lib/seed';
 import { friendlyError } from '@/lib/errors';
 
-export const ADMIN = '/rw-admin';
+export const ADMIN = '/admin';
 
 const nav = [
   { href: ADMIN, label: 'Dashboard', icon: LayoutDashboard, exact: true },
@@ -25,7 +25,7 @@ function NotConnected() {
     <div className="grid min-h-svh place-items-center p-6 text-center">
       <div className="max-w-md">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/rw-mark-tight-light.svg" alt="" className="mx-auto h-14 w-auto" />
+        <img src="/brand/xp-mark-light.svg" alt="" className="mx-auto h-14 w-auto" />
         <h1 className="mt-6 font-display text-2xl text-white">Admin panel not connected yet</h1>
         <p className="mt-3 text-sm text-neutral-400">Add the Firebase keys to <code className="text-gold">.env.local</code> (see .env.local.example and README) and restart the site.</p>
       </div>
@@ -66,7 +66,7 @@ function Shell({ children }: { children: React.ReactNode }) {
       <aside className="fixed hidden h-full w-60 flex-col border-r border-white/10 bg-pine-900 lg:flex">
         <Link href="/" className="flex items-center gap-3 border-b border-white/10 p-5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/rw-mark-tight-light.svg" alt="" className="h-9 w-auto" />
+          <img src="/brand/xp-mark-light.svg" alt="" className="h-9 w-auto" />
           <div>
             <div className="text-sm font-extrabold tracking-[0.12em] text-white">RIGHT <span className="text-gold">WAY</span></div>
             <div className="text-xs text-neutral-500">Admin Panel</div>
@@ -90,7 +90,7 @@ function Shell({ children }: { children: React.ReactNode }) {
         {/* Mobile: top bar + icon nav */}
         <header className="sticky top-0 z-30 flex items-center justify-between border-b border-white/10 bg-pine-900 px-3 py-2 lg:hidden">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/rw-mark-tight-light.svg" alt="Right Way" className="h-8 w-auto" />
+          <img src="/brand/xp-mark-light.svg" alt="X Property" className="h-8 w-auto" />
           <div className="flex gap-1">
             {nav.map(({ href, label, icon: Icon, exact }) => (
               <Link key={href} href={href} aria-label={label} className={`rounded-lg p-2 ${isActive(href, exact) ? 'bg-gold/15 text-gold' : 'text-neutral-400'}`}><Icon className="size-5" /></Link>

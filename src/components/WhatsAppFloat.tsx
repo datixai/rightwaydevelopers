@@ -6,7 +6,7 @@ export default function WhatsAppFloat({ whatsapp }: { whatsapp: string }) {
   if (!number) return null;
   return (
     <a
-      href={`https://wa.me/${number}?text=${encodeURIComponent('Hello Right Way, I would like to know more about a property.')}`}
+      href={`https://wa.me/${number}?text=${encodeURIComponent('Hello, I would like to know more about a property.')}`}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"

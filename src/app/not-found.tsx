@@ -8,7 +8,7 @@ export default function NotFound() {
       <span aria-hidden="true" className="pointer-events-none absolute select-none font-display text-[38vw] leading-none text-transparent [-webkit-text-stroke:1px_rgba(231,194,78,0.14)]">404</span>
       <div className="relative">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/rw-mark-tight-light.svg" alt="Right Way Developers and Real Estate" className="mx-auto h-20 w-auto" />
+        <img src="/brand/xp-mark-light.svg" alt="X Property" className="mx-auto h-20 w-auto" />
         <h1 className="mt-8 font-display text-4xl sm:text-5xl">
           This address is <em className="text-gilded italic">not on our map</em>
         </h1>

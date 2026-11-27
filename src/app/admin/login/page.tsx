@@ -29,7 +29,7 @@ export default function LoginPage() {
       <form onSubmit={onSubmit} className="w-full max-w-sm space-y-4 rounded-2xl border border-white/10 bg-pine-900 p-8">
         <div className="mb-2 flex flex-col items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/rw-mark-tight-light.svg" alt="Right Way" className="h-16 w-auto" />
+          <img src="/brand/xp-mark-light.svg" alt="X Property" className="h-16 w-auto" />
           <h1 className="font-display text-2xl text-white">Admin Login</h1>
         </div>
         <input name="email" type="email" required autoComplete="username" placeholder="Email" className="admin-input" />

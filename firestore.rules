@@ -13,8 +13,7 @@ service cloud.firestore {
       return request.auth != null
         && request.auth.token.firebase.sign_in_provider == 'password'
         && request.auth.token.email in [
-          'datixai.com@gmail.com',
-          'info@rightwaydevelopersandrealestate.com'
+          'datixai.com@gmail.com'
         ];
     }
 

@@ -7,16 +7,18 @@ import SiteImage from '@/components/SiteImage';
 import { getSettingsServer, getTeamServer } from '@/lib/firestore-server';
 import { breadcrumbJsonLd, jsonLd } from '@/lib/seo';
 import { safeUrl } from '@/lib/safe';
+import { site } from '@/config/site';
 
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: 'About Us: Real Estate & Construction Team in Gulberg Greens',
-  description: 'Right Way Developers and Real Estate brings construction, real estate sales, brokerage and rental services together under one team in Gulberg Greens, Islamabad.',
+  title: 'About Us: Real Estate & Construction Team',
+  description: 'X Property brings construction, real estate sales, brokerage and rental services together under one team.',
   alternates: { canonical: '/about-us' },
 };
 
-const MAP_EMBED = 'https://www.google.com/maps?q=Gulberg+Greens,+Islamabad,+Pakistan&z=14&output=embed';
+// Map shown on the About page: the city from site config until the client's address is set
+const mapEmbed = (q: string) => `https://www.google.com/maps?q=${encodeURIComponent(q)}&z=13&output=embed`;
 
 export default async function AboutUs() {
   const [team, settings] = await Promise.all([getTeamServer(), getSettingsServer()]);
@@ -26,8 +28,8 @@ export default async function AboutUs() {
       <PageHero
         eyebrow="About us"
         title={'Property,\n_Simplified._'}
-        text="Based in the prestigious Gulberg Greens, we provide an integrated approach to luxury real estate. Experience seamless transactions guided by seasoned professionals who value your time and investment."
-        image="/images/properties/villa-bahria-2.webp"
+        text="Based in the heart of the city, we provide an integrated approach to luxury real estate. Experience seamless transactions guided by seasoned professionals who value your time and investment."
+        image="/images/site/modern-house.webp"
         crumbs={[{ label: 'Home', href: '/' }, { label: 'About Us' }]}
       />
 
@@ -37,7 +39,7 @@ export default async function AboutUs() {
           <div>
             <Heading eyebrow="Our mission & core philosophy" title={'Four Companies\nWorth of Help.\n_One Team._'} />
             <p data-reveal className="mt-8 text-lg leading-relaxed text-ink/75">
-              Right Way Developers and Real Estate brings construction, real estate sales, brokerage, and rental services together under one team in
+              X Property brings construction, real estate sales, brokerage, and rental services together under one team in
               Islamabad. We built this company around a simple idea: property decisions shouldn&apos;t require juggling four different companies with
               four different sets of incentives.
             </p>
@@ -78,7 +80,7 @@ export default async function AboutUs() {
             <Heading
               center
               eyebrow="Leadership & trust"
-              title={'The People Behind\n_Right Way_'}
+              title={'The People Behind\n_X Property_'}
               text="A named contractor's credentials or a named agent's licensing carries far more weight than a generic company claim. We believe in putting faces to our promises."
               className="max-w-3xl"
             />
@@ -86,7 +88,16 @@ export default async function AboutUs() {
               {team.map((m) => (
                 <li key={m.id} className="group overflow-hidden rounded-[24px] bg-white shadow-[0_1px_0_rgba(15,43,21,0.05)] transition duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-pine-900/10">
                   <div className="relative aspect-[4/5] overflow-hidden bg-sand">
-                    {m.image && <SiteImage src={m.image} alt={m.name} fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover object-top transition duration-[1.2s] group-hover:scale-105" />}
+                    {m.image ? (
+                      <SiteImage src={m.image} alt={m.name} fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover object-top transition duration-[1.2s] group-hover:scale-105" />
+                    ) : (
+                      // No photo yet: monogram on the blueprint grid
+                      <div className="blueprint absolute inset-0 grid place-items-center bg-pine-800">
+                        <span className="grid size-32 place-items-center rounded-full border border-gold/40 font-display text-5xl text-gold-light">
+                          {m.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase()}
+                        </span>
+                      </div>
+                    )}
                     <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-pine-950/85 to-transparent" />
                     <div className="absolute inset-x-6 bottom-5 text-white">
                       <p className="text-xs font-bold uppercase tracking-[0.18em] text-gold-light">{m.role}</p>
@@ -105,7 +116,7 @@ export default async function AboutUs() {
       <section className="bg-pine-900 py-24 text-white sm:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1.3fr]">
           <div>
-            <Heading dark eyebrow="Gulberg Greens, Islamabad" title={'Visit Our\n_Office_'} />
+            <Heading dark eyebrow="Our office" title={'Visit Our\n_Office_'} />
             <dl data-reveal className="mt-10 space-y-6">
               <div className="flex gap-4">
                 <MapPin className="mt-1 size-5 shrink-0 text-gold" />
@@ -117,12 +128,12 @@ export default async function AboutUs() {
               </div>
             </dl>
             <div data-reveal className="mt-10 flex flex-wrap gap-3">
-              {safeUrl(settings.mapUrl) && <a href={safeUrl(settings.mapUrl)} target="_blank" rel="noopener noreferrer" className="btn-gold">View Gulberg Greens on Map <ArrowUpRight className="size-4" /></a>}
+              {safeUrl(settings.mapUrl) && <a href={safeUrl(settings.mapUrl)} target="_blank" rel="noopener noreferrer" className="btn-gold">View on Map <ArrowUpRight className="size-4" /></a>}
               <Link href="/contact-us" className="btn-ghost">Book a Visit</Link>
             </div>
           </div>
           <div data-reveal className="overflow-hidden rounded-[28px] border border-white/10">
-            <iframe title="Map of Gulberg Greens, Islamabad" src={MAP_EMBED} loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="h-[420px] w-full grayscale-[35%]" />
+            <iframe title="Office location map" src={mapEmbed(settings.address.includes('Your City') ? site.city : settings.address)} loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="h-[420px] w-full grayscale-[35%]" />
           </div>
         </div>
       </section>

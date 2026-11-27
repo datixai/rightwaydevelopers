@@ -5,9 +5,8 @@ import { site } from '@/config/site';
 import { KEYWORDS } from '@/lib/seo';
 
 // Kept within what Google shows in results (~60 / ~160 characters)
-const title = 'Right Way Developers & Real Estate | Islamabad Property';
-const description =
-  'Build, buy, sell or rent property in Islamabad with one team. Construction, sales, brokerage and rentals from Gulberg Greens, Islamabad.';
+const title = `${site.name} | Real Estate & Construction in ${site.city}`;
+const description = `Build, buy, sell or rent property in ${site.city} with one team. Construction, property sales, brokerage and rentals.`;
 
 const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope', display: 'swap' });
 const fraunces = Fraunces({ subsets: ['latin'], variable: '--font-fraunces', display: 'swap', style: ['normal', 'italic'], axes: ['opsz'] });
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
     other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } : undefined,
   },
-  other: { 'geo.region': 'PK-IS', 'geo.placename': 'Gulberg Greens, Islamabad', 'geo.position': '33.6025;73.1561', ICBM: '33.6025, 73.1561' },
+  other: { 'geo.region': 'PK', 'geo.placename': site.city },
   openGraph: {
     title,
     description,
@@ -38,7 +37,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     type: 'website',
     locale: 'en_PK',
-    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: `${site.name}, Gulberg Greens, Islamabad` }],
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: `${site.name}, real estate and construction` }],
   },
   twitter: { card: 'summary_large_image', title, description, images: ['/og-image.jpg'] },
 };

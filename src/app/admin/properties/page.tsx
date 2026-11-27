@@ -13,12 +13,12 @@ export default function PropertiesAdmin() {
       singular="property"
       emptyHint="No listings yet. Click Add property to create your first one."
       defaults={{
-        title: '', slug: '', purpose: 'For Sale', type: 'House / Villa', city: 'Islamabad', location: 'Gulberg Greens',
+        title: '', slug: '', purpose: 'For Sale', type: 'House / Villa', city: 'Islamabad', location: 'DHA Phase 2',
         price: 0, areaValue: 0, areaUnit: 'Marla', beds: 0, baths: 0, completion: 'Ready', furnishing: 'Unfurnished',
         amenities: [], image: '', gallery: [], description: '', featured: true, active: true,
       }}
       fields={[
-        { name: 'title', label: 'Title', type: 'text', required: true, hint: 'e.g. 10 Marla Modern House in Gulberg Greens' },
+        { name: 'title', label: 'Title', type: 'text', required: true, hint: 'e.g. 10 Marla Modern House in DHA Phase 2' },
         { name: 'purpose', label: 'Purpose', type: 'select', options: ['For Sale', 'For Rent'], half: true },
         { name: 'type', label: 'Property type', type: 'select', options: PROPERTY_TYPES, half: true, allowOther: true },
         { name: 'city', label: 'City', type: 'select', options: Object.keys(LOCATIONS), half: true, allowOther: true },

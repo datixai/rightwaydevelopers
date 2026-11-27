@@ -11,7 +11,7 @@ const services = [
   { title: 'Build', text: 'From plot to completion, we bring your property vision to life.', cta: 'Build With Us', href: '/build-with-us', image: '/images/site/construction-towers.webp', Icon: HardHat },
   { title: 'Buy', text: 'Islamabad homes, plots and investments, guided by local experts.', cta: 'Browse Properties', href: '/properties?purpose=sale', image: '/images/site/villa-sky.webp', Icon: Tag },
   { title: 'Sell', text: 'Reach the right buyers with complete support, from pricing to closing.', cta: 'List Your Property', href: '/contact-us?interest=sell', image: '/images/site/modern-facade.webp', Icon: Handshake },
-  { title: 'Rent', text: 'Find the right rental with expert guidance and tailored property listings.', cta: 'View Rentals', href: '/properties?purpose=rent', image: '/images/properties/apartment-dha-1.webp', Icon: KeyRound },
+  { title: 'Rent', text: 'Find the right rental with expert guidance and tailored property listings.', cta: 'View Rentals', href: '/properties?purpose=rent', image: '/images/properties/apartment-1.webp', Icon: KeyRound },
 ];
 
 export function Services() {
@@ -74,7 +74,7 @@ export function Story() {
           <Heading eyebrow="Our approach" title={"Property Shouldn't Feel\n_Complicated._"} />
           <div data-reveal className="mt-8 space-y-5 text-base leading-relaxed text-ink/75 sm:text-lg">
             <p>
-              We&apos;re based in Gulberg Greens, Islamabad, and work across the full property journey. Our approach is straightforward:
+              We work across the full property journey. Our approach is straightforward:
               understand what you&apos;re trying to achieve, connect you with the right part of our team, and stay involved until the job is done.
             </p>
             <p>
@@ -83,7 +83,7 @@ export function Story() {
             </p>
           </div>
           <div data-reveal className="mt-10 flex flex-wrap gap-3">
-            <Link href="/about-us" className="btn-pine">About Right Way <ArrowRight className="size-4" /></Link>
+            <Link href="/about-us" className="btn-pine">About Us <ArrowRight className="size-4" /></Link>
             <Link href="/contact-us" className="btn-line">Talk to Our Team</Link>
           </div>
         </div>
@@ -103,7 +103,7 @@ export function Featured({ properties }: { properties: Property[] }) {
           <Heading
             eyebrow="Properties worth exploring"
             title={'Featured\n_Properties_'}
-            text="Discover a selection of homes, plots and investment opportunities currently available through Right Way Developers and Real Estate."
+            text="Discover a selection of homes, plots and investment opportunities currently available through our team."
           />
           <Link data-reveal href="/properties" className="btn-line">View All Properties <ArrowUpRight className="size-4" /></Link>
         </div>
@@ -119,7 +119,7 @@ export function Featured({ properties }: { properties: Property[] }) {
 
 const reasons = [
   { title: 'One Point of Contact', text: 'Clear communication without being passed between unrelated companies.', Icon: UserRound },
-  { title: 'Local Understanding', text: 'A team based in Gulberg Greens, with a deep understanding of the local market.', Icon: MapPinned },
+  { title: 'Local Understanding', text: 'A local team with a deep understanding of the local market.', Icon: MapPinned },
   { title: 'Support Beyond', text: "Our relationship doesn't have to end once a property is bought or sold.", Icon: LifeBuoy },
 ];
 
@@ -143,7 +143,7 @@ function LifecycleRing() {
       <div className="absolute inset-0 grid place-items-center text-center">
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/rw-mark-tight-light.svg" alt="" className="mx-auto h-16 w-auto" />
+          <img src="/brand/xp-mark-light.svg" alt="" className="mx-auto h-16 w-auto" />
           <p className="mt-3 text-[10px] font-bold uppercase tracking-[0.25em] text-white/60">One company</p>
         </div>
       </div>
@@ -170,7 +170,7 @@ export function OneCompany() {
           <Heading dark eyebrow="Why one company" title={'One Company.\nFour Services.\n_A Simpler Journey._'} />
           <div data-reveal className="mt-8 space-y-4 text-base leading-relaxed text-white/70">
             <p>Property decisions often involve several different people: one for construction, another for buying or selling, and someone else for rentals. We take a more connected approach.</p>
-            <p>At Right Way Developers and Real Estate, the same team can support you across the property lifecycle. Whether you&apos;re buying land today, building tomorrow or managing the property later, you have one place to come back to.</p>
+            <p>With us, the same team can support you across the property lifecycle. Whether you&apos;re buying land today, building tomorrow or managing the property later, you have one place to come back to.</p>
           </div>
           <ul data-stagger className="mt-10 grid gap-4 sm:grid-cols-3">
             {reasons.map(({ title, text, Icon }) => (
@@ -208,7 +208,7 @@ export function BuildTeaser() {
           </p>
           <div data-reveal className="mt-10 overflow-hidden rounded-[22px]">
             <div className="relative aspect-[16/10]">
-              <SiteImage src="/images/site/sketch-plans.webp" alt="Architectural sketches of a modern house" fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" />
+              <SiteImage src="/images/site/modern-house.webp" alt="A modern house" fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" />
             </div>
           </div>
         </div>

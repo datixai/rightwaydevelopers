@@ -1,15 +1,10 @@
-# Right Way Developers and Real Estate
+# X Property
 
-> Real estate and construction company in Gulberg Greens, Islamabad, Pakistan. One team for building, buying, selling and renting property.
-
-- Office: Office No 01, Plaza# 11, GLC-RBS Gulberg Greens, Islamabad, Pakistan
-- Phone / WhatsApp: 0310 6488886
-- Email: info@rightwaydevelopersandrealestate.com
-- Hours: Monday to Friday 9:00 AM to 6:00 PM, Saturday by appointment
+> Demo website for a real estate and construction agency: one team for building, buying, selling and renting property.
 
 ## Pages
 
-- [Properties for sale and rent](https://rightwaydevelopersandrealestate.com/properties): homes, apartments, villas, plots and commercial property in Islamabad and Rawalpindi
-- [Build With Us](https://rightwaydevelopersandrealestate.com/build-with-us): residential villa and commercial construction, from consultation and planning to handover
-- [About Us](https://rightwaydevelopersandrealestate.com/about-us): mission and leadership (Syed Wajid Ali Shah, Founder & Chairman; Syed Asad Ali Shah, CEO; Syed Abdul Bari Gardezi, Managing Director)
-- [Contact Us](https://rightwaydevelopersandrealestate.com/contact-us)
+- [Properties for sale and rent](/properties): homes, apartments, villas, plots and commercial property, with filters
+- [Build With Us](/build-with-us): residential and commercial construction, from consultation and planning to handover
+- [About Us](/about-us): mission, team and office
+- [Contact Us](/contact-us)

@@ -33,14 +33,14 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
     <footer className="relative overflow-hidden bg-pine-950 text-white/75">
       <div className="blueprint pointer-events-none absolute inset-0 opacity-60" />
       {/* Big quiet wordmark */}
-      <p aria-hidden="true" className="pointer-events-none absolute -bottom-[0.18em] left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-display text-[19vw] font-semibold leading-none text-white/[0.035]">Right Way</p>
+      <p aria-hidden="true" className="pointer-events-none absolute -bottom-[0.18em] left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-display text-[19vw] font-semibold leading-none text-white/[0.035]">X Property</p>
 
       <div className="relative mx-auto max-w-7xl px-4 pb-10 pt-20 sm:px-6">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1.4fr]">
           <div>
             <Logo />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/60">
-              Construction, property sales, brokerage and rentals together under one team in Gulberg Greens, Islamabad.
+              Construction, property sales, brokerage and rentals together under one team.
             </p>
             {socials.length > 0 && (
               <ul className="mt-6 flex gap-2">
@@ -76,7 +76,7 @@ export default function Footer({ settings }: { settings: SiteSettings }) {
             </ul>
             {safeUrl(settings.mapUrl) && (
               <a href={safeUrl(settings.mapUrl)} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-gold-light hover:underline">
-                View Gulberg Greens on Map <ArrowUpRight className="size-4" />
+                View on Map <ArrowUpRight className="size-4" />
               </a>
             )}
           </div>

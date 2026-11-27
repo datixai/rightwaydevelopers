@@ -62,7 +62,7 @@ export default function EnquiryForm({
       source,
       message: message || '(no message)',
     };
-    setWaText(`Hello Right Way, I'm ${payload.name}.\n${variant === 'property' ? `About: ${propertyTitle}\n` : topic ? `Interested in: ${topic}\n` : ''}${payload.message}\nPhone: ${payload.phone}`);
+    setWaText(`Hello, I'm ${payload.name}.\n${variant === 'property' ? `About: ${propertyTitle}\n` : topic ? `Interested in: ${topic}\n` : ''}${payload.message}\nPhone: ${payload.phone}`);
 
     if (!firebaseReady) { setStatus('fallback'); return; }
     setStatus('sending');

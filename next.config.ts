@@ -29,16 +29,13 @@ const nextConfig: NextConfig = {
   images: { formats: ['image/avif', 'image/webp'] },
   // inlineCss puts the (small) stylesheet in the HTML so the first paint doesn't wait for a CSS file
   experimental: { optimizePackageImports: ['lucide-react'], inlineCss: true },
-  // Addresses from the old WordPress site keep working (and keep their Google ranking)
+  // Common WordPress addresses redirect, so a client moving from WordPress keeps old links working
   async redirects() {
     return [
       { source: '/home', destination: '/', permanent: true },
       { source: '/property', destination: '/properties', permanent: true },
       { source: '/listing-purpose/for-sale', destination: '/properties?purpose=sale', permanent: true },
       { source: '/listing-purpose/for-rent', destination: '/properties?purpose=rent', permanent: true },
-      { source: '/property-location/islamabad/dha-phase-2', destination: '/properties?city=Islamabad&location=DHA%20Phase%202', permanent: true },
-      { source: '/property-location/rawalpindi/bahria-town', destination: '/properties?city=Rawalpindi&location=Bahria%20Town', permanent: true },
-      { source: '/property-location/lahore/gulberg', destination: '/properties?city=Lahore&location=Gulberg', permanent: true },
       { source: '/property-location/:path*', destination: '/properties', permanent: true },
       { source: '/property-type/:path*', destination: '/properties', permanent: true },
       { source: '/feed', destination: '/', permanent: true },
